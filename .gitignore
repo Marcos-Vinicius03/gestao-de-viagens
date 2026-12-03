@@ -1,0 +1,24 @@
+# Dependências e builds
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Prisma Client gerado (recriado com `npm run prisma:generate`)
+backend/src/generated/
+
+# Variáveis de ambiente (versione apenas os .env.example)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Editor / SO
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

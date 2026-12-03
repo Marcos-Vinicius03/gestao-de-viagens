@@ -1,0 +1,18 @@
+// Prisma ORM 7 — a URL de conexão fica em prisma.config.ts (não no schema).
+// Docs: https://www.prisma.io/docs/orm/v7
+
+generator client {
+  provider            = "prisma-client"
+  output              = "../src/generated/prisma"
+  moduleFormat        = "esm"
+  importFileExtension = "js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// Entidades previstas (serão modeladas nas próximas etapas):
+// - Usuario
+// - Viagem
+// - Passageiro

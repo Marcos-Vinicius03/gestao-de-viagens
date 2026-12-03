@@ -1,0 +1,7 @@
+.status strong[data-status='online'] {
+  color: var(--color-success);
+}
+
+.status strong[data-status='indisponível'] {
+  color: var(--color-danger);
+}
